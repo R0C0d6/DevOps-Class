@@ -1,2 +1,2 @@
 Title: Our Project
-Goal: TBD
+Goal: Build a todo
