@@ -1,2 +1,2 @@
 Title: Our Project
-Goal: Build calender
+Goal: Build a todo
